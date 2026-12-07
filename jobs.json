@@ -1,0 +1,72 @@
+{
+  "updated_at": "2026-12-07 22:37",
+  "source_mode": "fallback",
+  "ice_blocked": true,
+  "sources": [
+    "인사혁신처 나라일터(gojobs.go.kr)"
+  ],
+  "source_status": {
+    "ice.go.kr": "blocked/error: ice.go.kr 해외 IP 차단 감지 (/law/main.do 리다이렉트, url=https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981&currPage=1)",
+    "gojobs.go.kr": "ok (4건)",
+    "incheon.go.kr/jobs": "error: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /jobs/main/recruit/public/list.do?page=1&pageRows=30&srchKey=ABCD&srchSort=deadline_ASC&srchVal=%EA%B8%B0%EA%B0%84%EC%A0%9C (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7fc27e748a70>, 'Connection to www.incheon.go.kr timed out. (connect timeout=15)'))"
+  },
+  "count": 4,
+  "jobs": [
+    {
+      "ntt_sn": "gojobs-401313",
+      "source": "나라일터",
+      "org": "인천광역시교육청 인천여자상업고등학교",
+      "region": "제물포구(구 동구)",
+      "subjects": "과학, 물리, 화학, 생물, 지구과학",
+      "title": "27학년도 인천여자상업고등학교 기간제교사 채용 공고",
+      "period": "2027. 03. 01. ~ 2028. 02. 29.",
+      "one_year_confirmed": true,
+      "apply_period": "2026-12-04 ~ 2026-12-07",
+      "reg_date": "2026-12-04",
+      "contact": "공고문 참조",
+      "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&selMenuNo=400&empmnsn=401313"
+    },
+    {
+      "ntt_sn": "gojobs-401200",
+      "source": "나라일터",
+      "org": "인천광역시교육청 인천광역시동부교육지원청 인천동방중학교",
+      "region": "남동구",
+      "subjects": "과학",
+      "title": "2027학년도 인천동방중학교 기간제교사 및 정원 외 한시적 기간제교사 채용 공고",
+      "period": "2027. 3. 1.~2028. 2. 29.",
+      "one_year_confirmed": true,
+      "apply_period": "2026-12-04 ~ 2026-12-08",
+      "reg_date": "2026-12-04",
+      "contact": "032-629-9072",
+      "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&selMenuNo=400&empmnsn=401200"
+    },
+    {
+      "ntt_sn": "gojobs-401156",
+      "source": "나라일터",
+      "org": "인천광역시교육청 인천비즈니스고등학교",
+      "region": "미추홀구",
+      "subjects": "과학, 통합과학",
+      "title": "2027학년도 인천비즈니스고 기간제교사 채용공고",
+      "period": "첨부파일 확인 필요",
+      "one_year_confirmed": false,
+      "apply_period": "2026-12-03 ~ 2026-12-05",
+      "reg_date": "2026-12-03",
+      "contact": "공고문 참조",
+      "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&selMenuNo=400&empmnsn=401156"
+    },
+    {
+      "ntt_sn": "gojobs-400510",
+      "source": "나라일터",
+      "org": "인천광역시교육청 인천광역시남부교육지원청 광성중학교",
+      "region": "제물포구(구 동구)",
+      "subjects": "과학",
+      "title": "2027학년도 광성중학교 기간제교원(과학,영어) 채용 공고",
+      "period": "2027.3.1.~2028.2.29.",
+      "one_year_confirmed": true,
+      "apply_period": "2026-11-26 ~ 2026-12-03",
+      "reg_date": "2026-11-25",
+      "contact": "공고문 참조",
+      "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&selMenuNo=400&empmnsn=400510"
+    }
+  ]
+}
