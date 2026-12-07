@@ -366,6 +366,7 @@ def parse_ice_detail_and_filter(session: requests.Session, post: dict) -> dict |
 def collect_from_ice(session: requests.Session, max_pages: int = 4) -> list[dict]:
     """1차 소스(ice.go.kr) 전체 수집 파이프라인"""
     raw_posts = fetch_ice_board_list(session, max_pages=max_pages)
+    print(f"[ice.go.kr] 목록 {len(raw_posts)}건 수집 완료, 상세 필터링 시작...", flush=True)
     jobs = []
     for post in raw_posts:
         try:
@@ -376,7 +377,8 @@ def collect_from_ice(session: requests.Session, max_pages: int = 4) -> list[dict
         except GeoBlockedError:
             raise
         except Exception as exc:
-            print(f"[경고][ice.go.kr] 게시글 {post['ntt_sn']} 파싱 실패: {exc}")
+            print(f"[경고][ice.go.kr] 게시글 {post['ntt_sn']} 파싱 실패: {exc}", flush=True)
+    print(f"[ice.go.kr] 조건 일치 공고 {len(jobs)}건 추출 완료", flush=True)
     return jobs
 
 
