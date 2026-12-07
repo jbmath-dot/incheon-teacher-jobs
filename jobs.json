@@ -1,14 +1,15 @@
 {
-  "updated_at": "2026-12-07 22:37",
+  "updated_at": "2026-12-07 22:41",
   "source_mode": "fallback",
   "ice_blocked": true,
   "sources": [
-    "인사혁신처 나라일터(gojobs.go.kr)"
+    "인사혁신처 나라일터(gojobs.go.kr)",
+    "인천일자리플랫폼(incheon.go.kr/jobs)"
   ],
   "source_status": {
     "ice.go.kr": "blocked/error: ice.go.kr 해외 IP 차단 감지 (/law/main.do 리다이렉트, url=https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981&currPage=1)",
     "gojobs.go.kr": "ok (4건)",
-    "incheon.go.kr/jobs": "error: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /jobs/main/recruit/public/list.do?page=1&pageRows=30&srchKey=ABCD&srchSort=deadline_ASC&srchVal=%EA%B8%B0%EA%B0%84%EC%A0%9C (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7fc27e748a70>, 'Connection to www.incheon.go.kr timed out. (connect timeout=15)'))"
+    "incheon.go.kr/jobs": "ok (0건)"
   },
   "count": 4,
   "jobs": [
