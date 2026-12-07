@@ -2,8 +2,8 @@ name: Update Incheon Teacher Jobs
 
 on:
   schedule:
-    # 매일 UTC 00:00 실행 = 한국시간(KST) 매일 오전 09:00
-    - cron: "0 0 * * *"
+    # 매시간 정각 실행 (KST/UTC 매시 00분)
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
