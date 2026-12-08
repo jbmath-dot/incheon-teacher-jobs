@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07 22:41",
+  "updated_at": "2026-12-08 12:28",
   "source_mode": "fallback",
   "ice_blocked": true,
   "sources": [
@@ -8,11 +8,25 @@
   ],
   "source_status": {
     "ice.go.kr": "blocked/error: ice.go.kr 해외 IP 차단 감지 (/law/main.do 리다이렉트, url=https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981&currPage=1)",
-    "gojobs.go.kr": "ok (4건)",
+    "gojobs.go.kr": "ok (5건)",
     "incheon.go.kr/jobs": "ok (0건)"
   },
-  "count": 4,
+  "count": 5,
   "jobs": [
+    {
+      "ntt_sn": "gojobs-401540",
+      "source": "나라일터",
+      "org": "인천광역시교육청 연수고등학교",
+      "region": "연수구",
+      "subjects": "수학",
+      "title": "2027학년도 연수고등학교 기간제교원 채용 공고(수학, 영어, 보건, 상담)",
+      "period": "첨부파일 확인 필요",
+      "one_year_confirmed": false,
+      "apply_period": "2026-12-09 ~ 2026-12-13",
+      "reg_date": "2026-12-08",
+      "contact": "032-621-4551",
+      "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&selMenuNo=400&empmnsn=401540"
+    },
     {
       "ntt_sn": "gojobs-401313",
       "source": "나라일터",
