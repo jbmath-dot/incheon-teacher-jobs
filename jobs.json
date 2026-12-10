@@ -1,42 +1,13 @@
 {
-  "updated_at": "2026-12-10 14:36",
+  "updated_at": "2026-12-11 07:16",
   "source_mode": "ice",
   "ice_blocked": false,
   "sources": [
     "인천광역시교육청(ice.go.kr)"
   ],
   "source_status": {
-    "ice.go.kr": "ok (2건)"
+    "ice.go.kr": "ok (0건)"
   },
-  "count": 2,
-  "jobs": [
-    {
-      "ntt_sn": "ice-3391796",
-      "source": "인천광역시교육청",
-      "org": "인하대학교사범대학부속중학교(사립)",
-      "region": "미추홀구",
-      "subjects": "과학",
-      "title": "N [인하사대부속중학교]  기간제교사[과학] 채용 공고",
-      "period": "첨부파일 확인 필요",
-      "one_year_confirmed": false,
-      "apply_period": "공고문 확인",
-      "reg_date": "2026.12.10.",
-      "contact": "032-452-9950",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3391796"
-    },
-    {
-      "ntt_sn": "ice-3391780",
-      "source": "인천광역시교육청",
-      "org": "인천고등학교(공립)",
-      "region": "미추홀구",
-      "subjects": "수학",
-      "title": "N 2027년 계약제교원(수학) 임용 공고",
-      "period": "첨부파일 확인 필요",
-      "one_year_confirmed": false,
-      "apply_period": "공고문 확인",
-      "reg_date": "2026.12.10.",
-      "contact": "032)451-0621",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3391780"
-    }
-  ]
+  "count": 0,
+  "jobs": []
 }
