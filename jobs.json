@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 10:40",
+  "updated_at": "2026-12-15 02:06",
   "source_mode": "fallback",
   "ice_blocked": true,
   "sources": [
@@ -8,11 +8,39 @@
   ],
   "source_status": {
     "ice.go.kr": "blocked/error: ice.go.kr 해외 IP 차단 감지 (/law/main.do 리다이렉트, url=https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981&currPage=1)",
-    "gojobs.go.kr": "ok (8건)",
+    "gojobs.go.kr": "ok (10건)",
     "incheon.go.kr/jobs": "ok (0건)"
   },
-  "count": 8,
+  "count": 10,
   "jobs": [
+    {
+      "ntt_sn": "gojobs-402057",
+      "source": "나라일터",
+      "org": "인천광역시교육청 인제고등학교",
+      "region": "남동구",
+      "subjects": "수학, 물리",
+      "title": "2027학년도 인제고등학교 기간제 교사(국어,수학,물리,사서) 채용 공고(12.14)",
+      "period": "2027. 3. 1. ~ 2028. 2. 29.",
+      "one_year_confirmed": true,
+      "apply_period": "2026-12-14 ~ 2026-12-18",
+      "reg_date": "2026-12-14",
+      "contact": "032-713-7654",
+      "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&selMenuNo=400&empmnsn=402057"
+    },
+    {
+      "ntt_sn": "gojobs-402055",
+      "source": "나라일터",
+      "org": "인천광역시교육청 인천광역시동부교육지원청 인송중학교",
+      "region": "연수구",
+      "subjects": "수학",
+      "title": "2027학년도 인송중학교 기간제교원(수학, 중국어) 채용 공고",
+      "period": "2027.3.1.~2028.2.29.",
+      "one_year_confirmed": true,
+      "apply_period": "2026-12-14 ~ 2026-12-18",
+      "reg_date": "2026-12-14",
+      "contact": "공고문 참조",
+      "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&selMenuNo=400&empmnsn=402055"
+    },
     {
       "ntt_sn": "gojobs-401888",
       "source": "나라일터",
