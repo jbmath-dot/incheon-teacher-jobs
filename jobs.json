@@ -1,28 +1,13 @@
 {
-  "updated_at": "2026-12-21 06:20",
+  "updated_at": "2026-12-21 10:02",
   "source_mode": "ice",
   "ice_blocked": false,
   "sources": [
     "인천광역시교육청(ice.go.kr)"
   ],
   "source_status": {
-    "ice.go.kr": "ok (1건)"
+    "ice.go.kr": "ok (0건)"
   },
-  "count": 1,
-  "jobs": [
-    {
-      "ntt_sn": "ice-3392984",
-      "source": "인천광역시교육청",
-      "org": "청학중학교(공립)",
-      "region": "연수구",
-      "subjects": "수학",
-      "title": "2027학년도 기간제교사(수학 한시적기간제) 채용",
-      "period": "첨부파일 확인 필요",
-      "one_year_confirmed": false,
-      "apply_period": "공고문 확인",
-      "reg_date": "2026.12.18.",
-      "contact": "032-629-8156",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3392984"
-    }
-  ]
+  "count": 0,
+  "jobs": []
 }
