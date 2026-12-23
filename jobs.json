@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 11:02",
+  "updated_at": "2026-12-23 18:44",
   "source_mode": "fallback",
   "ice_blocked": true,
   "sources": [
@@ -8,11 +8,25 @@
   ],
   "source_status": {
     "ice.go.kr": "blocked/error: ice.go.kr 해외 IP 차단 감지 (/law/main.do 리다이렉트, url=https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981&currPage=1)",
-    "gojobs.go.kr": "ok (10건)",
+    "gojobs.go.kr": "ok (11건)",
     "incheon.go.kr/jobs": "ok (0건)"
   },
-  "count": 10,
+  "count": 11,
   "jobs": [
+    {
+      "ntt_sn": "gojobs-402813",
+      "source": "나라일터",
+      "org": "인천광역시교육청 인천만수고등학교",
+      "region": "남동구",
+      "subjects": "화학",
+      "title": "인천만수고등학교 기간제교원(화학, 윤리) 채용 공고",
+      "period": "2027.3.1.~2028.2.29.",
+      "one_year_confirmed": true,
+      "apply_period": "2026-12-23 ~ 2026-12-28",
+      "reg_date": "2026-12-23",
+      "contact": "공고문 참조",
+      "url": "https://www.gojobs.go.kr/apmView.do?menuNo=401&selMenuNo=400&empmnsn=402813"
+    },
     {
       "ntt_sn": "gojobs-402801",
       "source": "나라일터",
