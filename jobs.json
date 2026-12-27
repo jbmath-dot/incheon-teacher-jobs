@@ -1,13 +1,42 @@
 {
-  "updated_at": "2026-12-28 00:58",
-  "source_mode": "fallback",
-  "ice_blocked": true,
-  "sources": [],
+  "updated_at": "2026-12-28 05:33",
+  "source_mode": "ice",
+  "ice_blocked": false,
+  "sources": [
+    "인천광역시교육청(ice.go.kr)"
+  ],
   "source_status": {
-    "ice.go.kr": "blocked/error: ice.go.kr 해외 IP 차단 감지 (/law/main.do 리다이렉트, url=https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981&currPage=1)",
-    "gojobs.go.kr": "error: HTTPSConnectionPool(host='www.gojobs.go.kr', port=443): Max retries exceeded with url: /apmList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gojobs.go.kr', port=443) at 0x7fb95c021890>, 'Connection to www.gojobs.go.kr timed out. (connect timeout=20)'))",
-    "incheon.go.kr/jobs": "error: HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /jobs/main/recruit/public/list.do?page=1&pageRows=30&srchKey=ABCD&srchSort=deadline_ASC&srchVal=%EA%B8%B0%EA%B0%84%EC%A0%9C (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.incheon.go.kr', port=443) at 0x7fb95c023d10>, 'Connection to www.incheon.go.kr timed out. (connect timeout=15)'))"
+    "ice.go.kr": "ok (2건)"
   },
-  "count": 0,
-  "jobs": []
+  "count": 2,
+  "jobs": [
+    {
+      "ntt_sn": "ice-3393877",
+      "source": "인천광역시교육청",
+      "org": "제물포고등학교(공립)",
+      "region": "제물포구(구 동구)",
+      "subjects": "과학",
+      "title": "N 2026학년도 제물포고등학교 기간제교원(생명과학) 채용 계획",
+      "period": "첨부파일 확인 필요",
+      "one_year_confirmed": false,
+      "apply_period": "공고문 확인",
+      "reg_date": "2026.12.27.",
+      "contact": "032-770-4763",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3393877"
+    },
+    {
+      "ntt_sn": "ice-3393827",
+      "source": "인천광역시교육청",
+      "org": "인천신정중학교(공립)",
+      "region": "연수구",
+      "subjects": "수학",
+      "title": "인천신정중학교 2027 계약제교원(국어, 영어, 수학, 음악, 미술, 정보, 보건, 사서, 특수, 체육) 채용 공고",
+      "period": "첨부파일 확인 필요",
+      "one_year_confirmed": false,
+      "apply_period": "공고문 확인",
+      "reg_date": "2026.12.24.",
+      "contact": "032-629-9427",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3393827"
+    }
+  ]
 }
