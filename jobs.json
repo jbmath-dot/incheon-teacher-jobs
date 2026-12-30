@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-30 03:41",
+  "updated_at": "2026-12-30 09:17",
   "source_mode": "ice",
   "ice_blocked": false,
   "sources": [
     "인천광역시교육청(ice.go.kr)"
   ],
   "source_status": {
-    "ice.go.kr": "ok (3건)"
+    "ice.go.kr": "ok (2건)"
   },
-  "count": 3,
+  "count": 2,
   "jobs": [
     {
       "ntt_sn": "ice-3394196",
@@ -16,7 +16,7 @@
       "org": "문일여자고등학교(사립)",
       "region": "남동구",
       "subjects": "수학",
-      "title": "N 2027학년도 계약제교원(기간제교사-국어, 수학, 중국어, 특수) 채용 공고",
+      "title": "2027학년도 계약제교원(기간제교사-국어, 수학, 중국어, 특수) 채용 공고",
       "period": "첨부파일 확인 필요",
       "one_year_confirmed": false,
       "apply_period": "공고문 확인",
@@ -37,20 +37,6 @@
       "reg_date": "2026.12.28.",
       "contact": "032-722-1605",
       "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3394181"
-    },
-    {
-      "ntt_sn": "ice-3394146",
-      "source": "인천광역시교육청",
-      "org": "인천미송중학교(공립)",
-      "region": "연수구",
-      "subjects": "과학",
-      "title": "2027학년도 인천미송중학교 계약제교원(영어, 미술, 음악, 국어, 보건, 과학) 채용 공고",
-      "period": "첨부파일 확인 필요",
-      "one_year_confirmed": false,
-      "apply_period": "공고문 확인",
-      "reg_date": "2026.12.28.",
-      "contact": "032-456-3127",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3394146"
     }
   ]
 }
