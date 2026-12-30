@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30 16:45",
+  "updated_at": "2026-12-31 00:55",
   "source_mode": "ice",
   "ice_blocked": false,
   "sources": [
@@ -10,6 +10,20 @@
   },
   "count": 3,
   "jobs": [
+    {
+      "ntt_sn": "ice-3394652",
+      "source": "인천광역시교육청",
+      "org": "구월여자중학교(공립)",
+      "region": "남동구",
+      "subjects": "과학",
+      "title": "N 2027학년도 구월여자중학교 기간제교사(과학,특수,사서,미술) 임용 공고",
+      "period": "첨부파일 확인 필요",
+      "one_year_confirmed": false,
+      "apply_period": "공고문 확인",
+      "reg_date": "2026.12.30.",
+      "contact": "032-629-7736",
+      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3394652"
+    },
     {
       "ntt_sn": "ice-3394575",
       "source": "인천광역시교육청",
@@ -37,20 +51,6 @@
       "reg_date": "2026.12.30.",
       "contact": "032-763-7825",
       "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3394478"
-    },
-    {
-      "ntt_sn": "ice-3394417",
-      "source": "인천광역시교육청",
-      "org": "영화국제관광고등학교(사립)",
-      "region": "제물포구(구 동구)",
-      "subjects": "과학",
-      "title": "N 2027학년도 영화국제관광고교 기간제교사(과학) 채용 공고",
-      "period": "첨부파일 확인 필요",
-      "one_year_confirmed": false,
-      "apply_period": "공고문 확인",
-      "reg_date": "2026.12.30.",
-      "contact": "032-764-7920",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3394417"
     }
   ]
 }
