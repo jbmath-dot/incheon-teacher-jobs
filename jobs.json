@@ -1,42 +1,15 @@
 {
-  "updated_at": "2027-01-01 16:59",
-  "source_mode": "ice",
-  "ice_blocked": false,
+  "updated_at": "2027-01-02 01:34",
+  "source_mode": "fallback",
+  "ice_blocked": true,
   "sources": [
-    "인천광역시교육청(ice.go.kr)"
+    "인천일자리플랫폼(incheon.go.kr/jobs)"
   ],
   "source_status": {
-    "ice.go.kr": "ok (2건)"
+    "ice.go.kr": "blocked/error: ice.go.kr 해외 IP 차단 감지 (/law/main.do 리다이렉트, url=https://www.ice.go.kr/ice/na/ntt/selectNttList.do?mi=10997&bbsId=1981&currPage=1)",
+    "gojobs.go.kr": "error: HTTPSConnectionPool(host='www.gojobs.go.kr', port=443): Max retries exceeded with url: /apmList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gojobs.go.kr', port=443) at 0x7f73d6e99a50>, 'Connection to www.gojobs.go.kr timed out. (connect timeout=20)'))",
+    "incheon.go.kr/jobs": "ok (0건)"
   },
-  "count": 2,
-  "jobs": [
-    {
-      "ntt_sn": "ice-3394833",
-      "source": "인천광역시교육청",
-      "org": "인화여자고등학교(공립)",
-      "region": "미추홀구",
-      "subjects": "과학",
-      "title": "N 2027학년도 인화여자고등학교 기간제교원 채용(국어, 공통과학)",
-      "period": "첨부파일 확인 필요",
-      "one_year_confirmed": false,
-      "apply_period": "공고문 확인",
-      "reg_date": "2026.12.31.",
-      "contact": "032-627-4288",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3394833"
-    },
-    {
-      "ntt_sn": "ice-3394822",
-      "source": "인천광역시교육청",
-      "org": "인천소방고등학교(공립)",
-      "region": "미추홀구",
-      "subjects": "화학",
-      "title": "2027학년도 계약제(화학 기간제) 교원 채용 공고",
-      "period": "첨부파일 확인 필요",
-      "one_year_confirmed": false,
-      "apply_period": "공고문 확인",
-      "reg_date": "2026.12.31.",
-      "contact": "032)760-0121",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3394822"
-    }
-  ]
+  "count": 0,
+  "jobs": []
 }
