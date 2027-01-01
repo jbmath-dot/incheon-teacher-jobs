@@ -1,14 +1,14 @@
 {
-  "updated_at": "2027-01-01 09:10",
+  "updated_at": "2027-01-01 16:59",
   "source_mode": "ice",
   "ice_blocked": false,
   "sources": [
     "인천광역시교육청(ice.go.kr)"
   ],
   "source_status": {
-    "ice.go.kr": "ok (3건)"
+    "ice.go.kr": "ok (2건)"
   },
-  "count": 3,
+  "count": 2,
   "jobs": [
     {
       "ntt_sn": "ice-3394833",
@@ -30,27 +30,13 @@
       "org": "인천소방고등학교(공립)",
       "region": "미추홀구",
       "subjects": "화학",
-      "title": "N 2027학년도 계약제(화학 기간제) 교원 채용 공고",
+      "title": "2027학년도 계약제(화학 기간제) 교원 채용 공고",
       "period": "첨부파일 확인 필요",
       "one_year_confirmed": false,
       "apply_period": "공고문 확인",
       "reg_date": "2026.12.31.",
       "contact": "032)760-0121",
       "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3394822"
-    },
-    {
-      "ntt_sn": "ice-3394711",
-      "source": "인천광역시교육청",
-      "org": "인성여자고등학교(사립)",
-      "region": "제물포구(구 동구)",
-      "subjects": "과학, 통합과학, 물리",
-      "title": "N 2027학년도 인성여자고등학교 기간제 교원 채용 공고(국어,역사,일반사회,중국어,물리,통합과학/계약기간, 인원수 첨부파일로 확인필요)",
-      "period": "첨부파일 확인 필요",
-      "one_year_confirmed": false,
-      "apply_period": "공고문 확인",
-      "reg_date": "2026.12.31.",
-      "contact": "032-627-1828",
-      "url": "https://www.ice.go.kr/ice/na/ntt/selectNttInfo.do?mi=10997&bbsId=1981&nttSn=3394711"
     }
   ]
 }
